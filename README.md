@@ -46,10 +46,8 @@ pii-redaction-tool/
 ├── sample_input/
 │   └── red_herring_prospectus.docx
 ├── output/
-│   └── redacted_output.docx
-└── screenshots/
-    ├── original.png
-    └── redacted.png
+    └── redacted_output.docx
+
 ```
 
 ## Installation
